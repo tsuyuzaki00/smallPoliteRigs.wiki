@@ -21,7 +21,7 @@ pointの作成 cPoint
 
 pointのミラー cPoint
 
-surfaceを並べるようの頂点を配置 手動
+surfaceを並べるようの頂点を配置 手動 or テンプレートを用意
 
 surfaceを作るための4点設定 
 
